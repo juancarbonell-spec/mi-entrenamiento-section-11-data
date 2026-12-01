@@ -40,11 +40,11 @@
       165
     ],
     "lthr": 150,
-    "icu_resting_hr": 45,
+    "icu_resting_hr": 44,
     "icu_weight": 69.8,
     "icu_sweet_spot_min": 0,
     "icu_sweet_spot_max": 0,
-    "trimp": 3.836021,
+    "trimp": 4.083339,
     "icu_warmup_time": 0,
     "icu_cooldown_time": 0,
     "icu_ignore_hr": false,
@@ -206,11 +206,11 @@
     "max_altitude": 96.0,
     "hr_load": 68,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8505026,
     "icu_intensity": 73.21333,
     "pace": 2.3732603,
     "athlete_max_hr": 170,
-    "group": "ee2af916"
+    "group": "ee2af916",
+    "average_stride": 0.8505026
   },
   {
     "id": "i215716400",
@@ -339,11 +339,11 @@
     "max_altitude": 96.0,
     "hr_load": 72,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8687347,
     "icu_intensity": 77.54948,
     "pace": 2.4323967,
     "athlete_max_hr": 170,
-    "group": "dfefe093"
+    "group": "dfefe093",
+    "average_stride": 0.8687347
   },
   {
     "id": "i214892290",
@@ -472,11 +472,11 @@
     "max_altitude": 96.0,
     "hr_load": 82,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8744532,
     "icu_intensity": 82.63529,
     "pace": 2.4490957,
     "athlete_max_hr": 170,
-    "group": "5d5b57fb"
+    "group": "5d5b57fb",
+    "average_stride": 0.8744532
   },
   {
     "id": "i214649502",
@@ -685,11 +685,11 @@
     "max_altitude": 96.0,
     "hr_load": 65,
     "hr_load_type": "HRSS",
-    "average_stride": 0.87109596,
     "icu_intensity": 75.04511,
     "pace": 2.4309242,
     "athlete_max_hr": 170,
-    "group": "0a14024d"
+    "group": "0a14024d",
+    "average_stride": 0.87109596
   },
   {
     "id": "i213610909",
@@ -822,11 +822,11 @@
       261,
       1257
     ],
-    "average_stride": 0.8093891,
     "icu_intensity": 69.73363,
     "pace": 2.2185302,
     "athlete_max_hr": 170,
-    "group": "ba22ba67"
+    "group": "ba22ba67",
+    "average_stride": 0.8093891
   },
   {
     "id": "i213164240",
@@ -1040,11 +1040,11 @@
       39,
       2358
     ],
-    "average_stride": 0.83507276,
     "icu_intensity": 78.93042,
     "pace": 2.2944663,
     "athlete_max_hr": 170,
-    "group": "0cf1ca03"
+    "group": "0cf1ca03",
+    "average_stride": 0.83507276
   },
   {
     "id": "i212150299",
@@ -1253,11 +1253,11 @@
     "max_altitude": 94.0,
     "hr_load": 65,
     "hr_load_type": "HRSS",
-    "average_stride": 0.83532375,
     "icu_intensity": 73.496,
     "pace": 2.315778,
     "athlete_max_hr": 170,
-    "group": "b421fba1"
+    "group": "b421fba1",
+    "average_stride": 0.83532375
   },
   {
     "id": "i210691889",
@@ -1389,11 +1389,11 @@
     "recording_stops": [
       2810
     ],
-    "average_stride": 0.8272942,
     "icu_intensity": 74.8581,
     "pace": 2.262606,
     "athlete_max_hr": 170,
-    "group": "fb94b51e"
+    "group": "fb94b51e",
+    "average_stride": 0.8272942
   },
   {
     "id": "i210300529",
@@ -1597,11 +1597,11 @@
     "recording_stops": [
       3
     ],
-    "average_stride": 0.7741059,
     "icu_intensity": 71.80703,
     "pace": 2.0982008,
     "athlete_max_hr": 170,
-    "group": "48eb4f59"
+    "group": "48eb4f59",
+    "average_stride": 0.7741059
   },
   {
     "id": "i209088989",
@@ -1733,11 +1733,11 @@
     "recording_stops": [
       2621
     ],
-    "average_stride": 0.7990502,
     "icu_intensity": 74.42858,
     "pace": 2.1615608,
     "athlete_max_hr": 170,
-    "group": "057450b4"
+    "group": "057450b4",
+    "average_stride": 0.7990502
   },
   {
     "id": "i208854215",
@@ -1950,11 +1950,11 @@
     "recording_stops": [
       4
     ],
-    "average_stride": 0.83211577,
     "icu_intensity": 74.16861,
     "pace": 2.2753038,
     "athlete_max_hr": 170,
-    "group": "3c5135c9"
+    "group": "3c5135c9",
+    "average_stride": 0.83211577
   },
   {
     "id": "i207332585",
@@ -2084,11 +2084,11 @@
     "max_altitude": 94.4808,
     "hr_load": 71,
     "hr_load_type": "HRSS",
-    "average_stride": 0.80369544,
     "icu_intensity": 73.29396,
     "pace": 2.1915953,
     "athlete_max_hr": 170,
-    "group": "9ec05eda"
+    "group": "9ec05eda",
+    "average_stride": 0.80369544
   },
   {
     "id": "i206936474",
@@ -2223,11 +2223,11 @@
     "recording_stops": [
       1
     ],
-    "average_stride": 0.862606,
     "icu_intensity": 78.68172,
     "pace": 2.374974,
     "athlete_max_hr": 170,
-    "group": "26346295"
+    "group": "26346295",
+    "average_stride": 0.862606
   },
   {
     "id": "i206677679",
@@ -2431,11 +2431,11 @@
     "recording_stops": [
       4010
     ],
-    "average_stride": 0.8371713,
     "icu_intensity": 82.70137,
     "pace": 2.3291368,
     "athlete_max_hr": 170,
-    "group": "37a7dd61"
+    "group": "37a7dd61",
+    "average_stride": 0.8371713
   },
   {
     "id": "i205222871",
@@ -2568,11 +2568,11 @@
     "recording_stops": [
       1128
     ],
-    "average_stride": 0.83407223,
     "icu_intensity": 81.65877,
     "pace": 2.3206694,
     "athlete_max_hr": 170,
-    "group": "12c10736"
+    "group": "12c10736",
+    "average_stride": 0.83407223
   },
   {
     "id": "i204293395",
@@ -2784,11 +2784,11 @@
     "recording_stops": [
       2774
     ],
-    "average_stride": 0.82953554,
     "icu_intensity": 77.10539,
     "pace": 2.2656198,
     "athlete_max_hr": 170,
-    "group": "31108490"
+    "group": "31108490",
+    "average_stride": 0.82953554
   },
   {
     "id": "i202634123",
@@ -2919,11 +2919,11 @@
     "max_altitude": 96.0,
     "hr_load": 72,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8047979,
     "icu_intensity": 74.19921,
     "pace": 2.1819308,
     "athlete_max_hr": 170,
-    "group": "493503a2"
+    "group": "493503a2",
+    "average_stride": 0.8047979
   },
   {
     "id": "i201795216",
@@ -3124,11 +3124,11 @@
     "max_altitude": 94.0,
     "hr_load": 76,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8423958,
     "icu_intensity": 77.827484,
     "pace": 2.3053508,
     "athlete_max_hr": 170,
-    "group": "b509f0d9"
+    "group": "b509f0d9",
+    "average_stride": 0.8423958
   },
   {
     "id": "i200957887",
@@ -3331,11 +3331,11 @@
     "recording_stops": [
       2314
     ],
-    "average_stride": 0.8368684,
     "icu_intensity": 70.28599,
     "pace": 2.2842214,
     "athlete_max_hr": 170,
-    "group": "cb3cdcdc"
+    "group": "cb3cdcdc",
+    "average_stride": 0.8368684
   },
   {
     "id": "i200264939",
@@ -3538,11 +3538,11 @@
     "recording_stops": [
       3784
     ],
-    "average_stride": 0.7855527,
     "icu_intensity": 75.56388,
     "pace": 2.1042392,
     "athlete_max_hr": 170,
-    "group": "65219dee"
+    "group": "65219dee",
+    "average_stride": 0.7855527
   },
   {
     "id": "i199372897",
@@ -3742,11 +3742,11 @@
     "max_altitude": 92.0,
     "hr_load": 31,
     "hr_load_type": "HRSS",
-    "average_stride": 0.8163122,
     "icu_intensity": 70.03924,
     "pace": 2.204545,
     "athlete_max_hr": 170,
-    "group": "8e5308b8"
+    "group": "8e5308b8",
+    "average_stride": 0.8163122
   },
   {
     "id": "i198199984",
