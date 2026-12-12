@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-12",
+    "ctl": 28.757608,
+    "atl": 40.73005,
+    "rampRate": 3.2952785,
+    "ctlLoad": 0.0,
+    "atlLoad": 0.0,
+    "sportInfo": [
+      {
+        "type": "Ride"
+      }
+    ],
+    "updated": "2026-12-12T05:14:36.334+00:00",
+    "restingHR": 42,
+    "hrv": 47.0,
+    "sleepSecs": 26940,
+    "sleepScore": 88.0,
+    "sleepQuality": 2,
+    "steps": 13,
+    "tempWeight": false,
+    "tempRestingHR": false,
+    "BodyBatteryMax": 99,
+    "BodyBatteryMin": 58
+  },
+  {
     "id": "2026-12-11",
     "ctl": 29.45053,
     "atl": 46.98476,
@@ -1466,29 +1490,5 @@
     "tempRestingHR": false,
     "BodyBatteryMax": 38,
     "BodyBatteryMin": 10
-  },
-  {
-    "id": "2026-10-12",
-    "ctl": 7.532592,
-    "atl": 1.4952083,
-    "rampRate": -1.3661146,
-    "ctlLoad": 0.0,
-    "atlLoad": 0.0,
-    "sportInfo": [
-      {
-        "type": "Ride"
-      }
-    ],
-    "updated": "2026-10-12T22:41:29.841+00:00",
-    "restingHR": 46,
-    "hrv": 35.0,
-    "sleepSecs": 36660,
-    "sleepScore": 80.0,
-    "sleepQuality": 2,
-    "steps": 4649,
-    "tempWeight": false,
-    "tempRestingHR": false,
-    "BodyBatteryMax": 65,
-    "BodyBatteryMin": 21
   }
 ]
