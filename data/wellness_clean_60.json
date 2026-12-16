@@ -11,11 +11,12 @@
         "type": "Ride"
       }
     ],
-    "updated": "2026-12-16T00:47:39.148+00:00",
-    "restingHR": 46,
+    "updated": "2026-12-16T03:06:12.662+00:00",
+    "restingHR": 45,
+    "steps": 19,
     "tempWeight": false,
     "tempRestingHR": false,
-    "BodyBatteryMax": 59,
+    "BodyBatteryMax": 76,
     "BodyBatteryMin": 47
   },
   {
