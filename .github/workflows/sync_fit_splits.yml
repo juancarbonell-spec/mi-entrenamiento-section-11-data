@@ -1,8 +1,6 @@
 name: Sync FIT Splits from Garmin
 
 on:
-  schedule:
-    - cron: '0 */6 * * *'   # cada 6 horas
   workflow_dispatch:
     inputs:
       max_activities:
