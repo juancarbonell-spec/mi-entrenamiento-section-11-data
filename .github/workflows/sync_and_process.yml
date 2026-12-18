@@ -32,14 +32,12 @@ jobs:
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
         run: python scripts/sync_dropbox.py
 
-      - name: Procesar FIT y generar CSVs
-        run: python scripts/procesar_fit.py
 
       - name: Commit y push de resultados
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add FIT/ data/
+          git add FIT/
           git diff --cached --quiet || {
             git commit -m "Auto: sync Dropbox + actualizar CSVs [skip ci]"
             git pull --rebase origin main
