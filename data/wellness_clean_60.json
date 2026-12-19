@@ -11,17 +11,17 @@
         "type": "Ride"
       }
     ],
-    "updated": "2026-12-19T16:03:51.240+00:00",
+    "updated": "2026-12-19T23:11:14.676+00:00",
     "restingHR": 42,
     "hrv": 45.0,
     "sleepSecs": 29820,
     "sleepScore": 82.0,
     "sleepQuality": 2,
-    "steps": 335,
+    "steps": 415,
     "tempWeight": true,
     "tempRestingHR": false,
     "BodyBatteryMax": 100,
-    "BodyBatteryMin": 55
+    "BodyBatteryMin": 53
   },
   {
     "id": "2026-12-18",
