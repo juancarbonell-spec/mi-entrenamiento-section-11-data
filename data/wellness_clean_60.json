@@ -11,12 +11,16 @@
         "type": "Ride"
       }
     ],
-    "updated": "2026-12-20T02:51:32.306+00:00",
+    "updated": "2026-12-20T11:07:36.627+00:00",
     "restingHR": 44,
-    "steps": 45,
+    "hrv": 52.0,
+    "sleepSecs": 23760,
+    "sleepScore": 73.0,
+    "sleepQuality": 3,
+    "steps": 239,
     "tempWeight": false,
     "tempRestingHR": false,
-    "BodyBatteryMax": 87,
+    "BodyBatteryMax": 97,
     "BodyBatteryMin": 63
   },
   {
@@ -103,14 +107,14 @@
         "type": "Ride"
       }
     ],
-    "updated": "2026-12-16T23:55:43.753+00:00",
+    "updated": "2026-12-20T10:55:53.557+00:00",
     "restingHR": 42,
     "hrv": 43.0,
     "sleepSecs": 35935,
     "sleepScore": 87.0,
     "sleepQuality": 2,
     "vo2max": 45.0,
-    "steps": 12745,
+    "steps": 12785,
     "tempWeight": false,
     "tempRestingHR": false,
     "BodyBatteryMax": 99,
