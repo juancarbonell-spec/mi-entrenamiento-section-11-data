@@ -40,6 +40,9 @@
     "gap": 2.5360348,
     "gap_model": "STRAVA_RUN",
     "use_elevation_correction": true,
+    "gear": {
+      "id": "83186"
+    },
     "device_name": "Garmin fenix 7",
     "external_id": "25483557012",
     "file_sport_index": 0,
