@@ -2,23 +2,23 @@
   {
     "id": "2026-12-30",
     "ctl": 34.332256,
-    "atl": 43.887947,
+    "atl": 44.420437,
     "rampRate": 1.17453,
     "ctlLoad": 0.0,
-    "atlLoad": 0.0,
+    "atlLoad": 4.0,
     "sportInfo": [
       {
         "type": "Ride"
       }
     ],
-    "updated": "2026-12-30T16:20:58.087+00:00",
+    "updated": "2026-12-30T18:44:32.641+00:00",
     "restingHR": 41,
     "hrv": 47.0,
     "sleepSecs": 27875,
     "sleepScore": 71.0,
     "sleepQuality": 3,
     "steps": 2321,
-    "tempWeight": false,
+    "tempWeight": true,
     "tempRestingHR": false,
     "BodyBatteryMax": 100,
     "BodyBatteryMin": 56
